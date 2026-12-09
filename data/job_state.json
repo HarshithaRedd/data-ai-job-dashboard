@@ -1,1197 +1,1232 @@
 {
-  "d512036f618543f84c69": {
-    "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+  "a80ede88ef2d2ee196bb": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Apex Systems",
-    "job_title": "Business Analyst, IAM Governance/",
-    "application_url": "https://www.apexsystems.com/job/3061415_usa/business-analyst-iam-governance"
+    "job_title": "Database Administrator",
+    "application_url": "https://www.apexsystems.com/job/3061401_usa/database-administrator"
   },
-  "b049c283c11ddbda4c6e": {
-    "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+  "7acd5abe03cf1ad9fbb6": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Apex Systems",
-    "job_title": "Business Analyst",
-    "application_url": "https://www.apexsystems.com/job/3061445_usa/business-analyst"
+    "job_title": "Machine Learning Engineer",
+    "application_url": "https://www.apexsystems.com/job/3060458_usa/machine-learning-engineer"
+  },
+  "c09bd5a2e7bd1a47a959": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Apex Systems",
+    "job_title": "Data Analyst – Fleet Operations & Analytics",
+    "application_url": "https://www.apexsystems.com/job/3060303_usa/data-analyst--fleet-operations--analytics"
+  },
+  "c3e84cbf305149f5b20f": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Apex Systems",
+    "job_title": "Security Analyst (IT)",
+    "application_url": "https://www.apexsystems.com/job/3061546_usa/security-analyst-it"
   },
   "7616766a6fb7e79605b7": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Engineer",
     "application_url": "https://motionrecruitment.com/tech-jobs/montreal/direct-hire/data-engineer/893502"
   },
   "24ba2d63fe8ea728c92f": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Architect",
     "application_url": "https://motionrecruitment.com/tech-jobs/marlborough-/direct-hire/data-architect/895066"
   },
   "a4d6cf528df7012a67c2": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Engineer - Boston, MA",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/data-engineer-boston-ma/895566"
   },
   "e6ae645b07818ee92701": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Databricks Engineer / Fully Remote / Backed by Databricks Ventures",
     "application_url": "https://motionrecruitment.com/tech-jobs/chicago/direct-hire/databricks-engineer-fully-remote-backed-by-databricks-ventures/894327"
   },
   "9e1dd074b7ec71e4e5fc": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Staff Data Scientist (Remote EST)",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/staff-data-scientist-remote-est/894983"
   },
   "83eb8b9e604fc625c997": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Analytics Translator (Business Analyst)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/data-analytics-translator-business-analyst/894966"
   },
   "4ab0b2aceac19dbd93a5": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Engineer (Postgres)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/data-engineer-postgres/894957"
   },
   "2d5b2649061659a35bc4": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Lead Data Architect - Remote EST (Insurance Experience Required)",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/lead-data-architect-remote-est-insurance-experience-required/894663"
   },
   "fa5c8e33aa479ac1404b": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Lead Data Engineer, Scientific Data - Boston, Ma",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/lead-data-engineer-scientific-data-boston-ma/894317"
   },
   "8a9546223c2bf603be64": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Life Sciences Data Engineer - Cambridge, MA",
     "application_url": "https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/senior-life-sciences-data-engineer-cambridge-ma/893866"
   },
   "c95c69611cfa4f5351cd": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Data Engineer (Cloud, Databricks & Advanced Analytics)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/senior-data-engineer-cloud-databricks-and-advanced-analytics/894021"
   },
   "752ab831265edb4a0421": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Quantitative Analytics Engineer - Python/SQL/Finance - Boston, MA",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/quantitative-analytics-engineer-python-sql-finance-boston-ma/893559"
   },
   "179de2fb1601500c02bd": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Investment Data Analyst - Boston, MA",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/investment-data-analyst-boston-ma/893560"
   },
   "bfb815dcc8591a088db4": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Agentic AI Engineer",
     "application_url": "https://motionrecruitment.com/tech-jobs/webster-/direct-hire/agentic-ai-engineer/893539"
   },
   "6dfa29568b994667a8da": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Lead Data Engineer (Remote in NH)",
     "application_url": "https://motionrecruitment.com/tech-jobs/manchester/direct-hire/lead-data-engineer-remote-in-nh/893097"
   },
   "1e7e9b2d0d435e168fdf": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Lead Data Platform Engineer (Remote in ME)",
     "application_url": "https://motionrecruitment.com/tech-jobs/portland/direct-hire/lead-data-platform-engineer-remote-in-me/893096"
   },
   "87f24c3942eec6a2a998": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Scientific Data Engineer (Remote in MA)",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/senior-scientific-data-engineer-remote-in-ma/893095"
   },
   "666e70be5cca52d9aa11": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Databricks Engineer / Remote / Contract",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/contract/databricks-engineer-remote-contract/892736"
   },
   "a24015c3d3d9a50ff7de": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Staff Data Architect - Remote (EST)",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/staff-data-architect-remote-est/892444"
   },
   "c27af712304b429bf64a": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Principal Data Scientist - Remote (EST)",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/principal-data-scientist-remote-est/892443"
   },
   "e7905ac6d755fda0d52a": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Lead Data Architect",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/lead-data-architect/892399"
   },
   "58d7efd063a8aa44eef8": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Remote Staff Data Scientist",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/remote-staff-data-scientist/892174"
   },
   "d067ca5f7987ebd6f5df": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Remote Lead Data Architect - Snowflake/SQL/Python",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/direct-hire/remote-lead-data-architect-snowflake-sql-python/892161"
   },
   "929a33ec249a83bc45b9": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Analytics Engineer - dbt/SQL/Python - Boston, Ma",
     "application_url": "https://motionrecruitment.com/tech-jobs/boston/contract/senior-analytics-engineer-dbt-sql-python-boston-ma/892031"
   },
   "aa056ca18327d8e8f2ed": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Data Engineer (ADF / Snowflake / Terraform)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/senior-data-engineer-adf-snowflake-terraform/891891"
   },
   "41d0435cd1bad97a15fe": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Data Engineer (Snowflake / dbt / Fivetran / AWS)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/senior-data-engineer-snowflake-dbt-fivetran-aws/891892"
   },
   "15f141f7e604c151832a": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Engineer (Snowflake, Python, AI/ML Data Pipelines)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/contract/data-engineer-snowflake-python-ai-ml-data-pipelines/891815"
   },
   "ac913caadefeaa9d0a60": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Engineer (Snowflake, Python, AI/ML Data Pipelines)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/contract/data-engineer-snowflake-python-ai-ml-data-pipelines/891811"
   },
   "32d5d84ff07e48b35fdd": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "SAP Master Data Architect - Needham, Ma",
     "application_url": "https://motionrecruitment.com/tech-jobs/needham/direct-hire/sap-master-data-architect-needham-ma/888810"
   },
   "4013757fbda640752fe6": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Data Engineer (dbt, Snowflake, Modern Analytics Stack)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/senior-data-engineer-dbt-snowflake-modern-analytics-stack/891598"
   },
   "01a0bdefd40d307d2fff": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior Data Engineer | dbt, Snowflake & Data Transformation",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/senior-data-engineer-dbt-snowflake-and-data-transformation/891600"
   },
   "daa3e2d26d4032e1ed04": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Senior AI Engineer II",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/senior-ai-engineer-ii/891580"
   },
   "04610522eb708a5f80ae": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Agentic AI Engineer",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/agentic-ai-engineer/891578"
   },
   "8e507a40a646b69b913b": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Engineer (Databricks)",
     "application_url": "https://motionrecruitment.com/tech-jobs/dallas/direct-hire/data-engineer-databricks/891575"
   },
   "9a28e93eb4abf69a9f14": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Motion Recruitment",
     "job_title": "Data Engineer (Snowflake / dbt / Fivetran)",
     "application_url": "https://motionrecruitment.com/tech-jobs/addison/direct-hire/data-engineer-snowflake-dbt-fivetran/891565"
   },
-  "4afd02406d43462185b1": {
-    "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+  "8c70058e6e7ed4c83006": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Robert Half",
-    "job_title": "193 results for Data Engineer jobs",
+    "job_title": "208 results for Data Engineer jobs",
     "application_url": "https://www.roberthalf.com/us/en/jobs/all/data-engineer"
+  },
+  "bec505c4228c5963e465": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "ManpowerGroup",
+    "job_title": "Treasury Analyst – Join a Global Industry Leader's Treasury Team",
+    "application_url": "https://www.manpower.com/en/job/management/treasuryanalystjoinaglobalindustryleaderstreasuryteam/5924193"
   },
   "2a655a025e9258d5b76f": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Support Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/109625889-support-analyst?oga=true"
   },
   "02e4361c9124b313e587": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Data Architect",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/107710098-data-architect?oga=true"
   },
   "e8f6fd68f0c8963a7a1b": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Applications System Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/107273359-applications-system-analyst?oga=true"
   },
   "3a12d7e1695e93f24087": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "MDM Data Analyst I",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/103472117-mdm-data-analyst-i?oga=true"
   },
   "2b87177fd8a91d1b3c10": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Data Migration Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/100992416-data-migration-analyst?oga=true"
   },
   "bce9bd6942bda16e1d08": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Data Security analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/100745719-data-security-analyst?oga=true"
   },
   "17b90594009fe99d1583": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Computer Vision Algorithm Engineer",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/100672079-computer-vision-algorithm-engineer?oga=true"
   },
   "36926768d7d1374bbba5": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "EDI Programmer Analyst & Manager",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/93892950-edi-programmer-analyst-manager?oga=true"
   },
   "80c10598e102ec2e4da0": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Mobile Automation Test Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/93157465-mobile-automation-test-analyst?oga=true"
   },
   "4299b8fc9cc8be3bfc33": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Application Support Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/88443359-application-support-analyst?oga=true"
   },
   "c6ecd4c346de62f82786": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Shipboard Business Systems Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/87837860-shipboard-business-systems-analyst?oga=true"
   },
   "ff66976e897c4a7cacad": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "EFT Processing Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/87772674-eft-processing-analyst?oga=true"
   },
   "618dae4b9e249bc47945": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Sr. IT Communication Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/86563413-sr-it-communication-analyst?oga=true"
   },
   "9247a1e706741e8b0544": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Business Analyst/Qlikeview Developer",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/86505098-business-analyst-qlikeview-developer?oga=true"
   },
   "62f9684d4a4312d88e6f": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Business analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/86239602-business-analyst?oga=true"
   },
   "0824e44805cde39b3822": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Administrative Assistant/Entry Level Business Analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/86114043-administrative-assistant-entry-level-business-analyst?oga=true"
   },
   "cc841923fe467641e8cf": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Business analyst",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/85863294-business-analyst?oga=true"
   },
   "598b89494bc90bc7bd81": {
     "first_seen": "2026-10-20T18:55:42+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "US Tech Solutions",
     "job_title": "Sr. Data Analyst/BIE",
     "application_url": "https://jobs.smartrecruiters.com/USTechSolutions2/85837517-sr-data-analyst-bie?oga=true"
   },
   "46477dae9f669c6cdc9a": {
     "first_seen": "2026-11-30T22:57:45+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Pyramid Consulting",
     "job_title": "Sales & Growth Analyst (Fashion)",
     "application_url": "https://www.pyramidcg.com/job-details/sales-growth-analyst-fashion-in-fashion-jobs-1817573"
   },
   "a704b7bebf98fdd5cf1c": {
     "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Pyramid Consulting",
     "job_title": "Analyst, Brand Performance",
     "application_url": "https://www.pyramidcg.com/job-details/analyst-brand-performance-in-fashion-jobs-1814123"
   },
   "722e08f8fbf2bdcf0ede": {
     "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Pyramid Consulting",
     "job_title": "eCommerce Analyst Temp",
     "application_url": "https://www.pyramidcg.com/job-details/ecommerce-analyst-temp-in-ecommerce-jobs-1813162"
   },
   "65f6b35fe74922c4b268": {
     "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Pyramid Consulting",
     "job_title": "Part-Time Accounts Receivable Analyst",
     "application_url": "https://www.pyramidcg.com/job-details/part-time-accounts-receivable-analyst-in-accounting-finance-jobs-1811189"
   },
   "fd475ff25da3c9f72e0e": {
     "first_seen": "2026-11-30T22:57:45+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Pyramid Consulting",
     "job_title": "Temp Data Engineer",
     "application_url": "https://www.pyramidcg.com/job-details/temp-data-engineer-in-information-technology-jobs-1777698"
   },
+  "39720b9c337a04ed11f6": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Rose International",
+    "job_title": "Business Analyst - Requirements Analysis & Process Improvement",
+    "application_url": "https://www.roseint.com/Jobs/Analyst-AZ-Tempe-Rose-International-Job-511791.html"
+  },
+  "59c939802727977bae1a": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Rose International",
+    "job_title": "Senior Application Security Analyst",
+    "application_url": "https://www.roseint.com/Jobs/IT-Security-Analyst-AZ-Tempe-Rose-International-Job-511775.html"
+  },
   "479703889a9a82fe89ca": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "Sales Operations and CRM Business Analyst",
     "application_url": "https://www.roseint.com/Jobs/Business-Analyst-CA-Irvine-Rose-International-Job-511762.html"
   },
   "db96a00e930b86a90ea7": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "NEW JOB OPENING SENIOR BUSINESS SYSTEMS ANALYST (UTILITY SYSTEMS & DATA MODELING) IN CHATTANOOGA, TN, USA!",
     "application_url": "https://www.roseint.com/Jobs/Business-Analyst-TN-Chattanooga-Rose-International-Job-511754.html"
   },
   "3fb38f05906fec760970": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
-    "job_title": "NEW JOB OPENING PROJECT FINANCIAL ANALYST - SAP AND ACCOUNTING IN ROSEVILLE, MN, USA!",
+    "job_title": "NEW JOB OPENING PROJECT FINANCIAL ANALYST - SAP AND ACCOUNTING IN Roseville, MN, USA!",
     "application_url": "https://www.roseint.com/Jobs/Financial-Analyst-MN-Roseville-Rose-International-Job-511753.html"
+  },
+  "77e343769ca1a1706eb6": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Rose International",
+    "job_title": "Business Data Analyst",
+    "application_url": "https://www.roseint.com/Jobs/Database-Analyst-CA-San-Diego-Rose-International-Job-511733.html"
   },
   "2203a61ef524b248e838": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "NEW JOB OPENING SENIOR AI SOLUTIONS ARCHITECT AI STRATEGY & GOVERNANCE CONSULTANT IN COLUMBIA, SC, USA!",
     "application_url": "https://www.roseint.com/Jobs/Information-Analyst-SC-Columbia-Rose-International-Job-511721.html"
   },
   "883cd1418ad64056c6b8": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "Senior Azure Databricks Data Engineer Apache Spark & Python",
     "application_url": "https://www.roseint.com/Jobs/Data-Engineer-Remote-Rose-International-Job-511719.html"
   },
   "1c76318ec69c36930e2e": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "NEW JOB OPENING SENIOR FUNCTIONAL BUSINESS ANALYST AGILE, WATERFALL & BUSINESS PROCESS IMPROVEMENT IN LANSING, MI, USA!",
     "application_url": "https://www.roseint.com/Jobs/Business-Analyst-MI-Lansing-Rose-International-Job-511704.html"
   },
   "82d47cd5e6f00d2e6b74": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "NEW JOB OPENING HR REPORTING & POWER BI DATA ANALYST-WORKFORCE & TALENT ACQUISITION ANALYTICS IN Marysville, OH, USA!",
     "application_url": "https://www.roseint.com/Jobs/Reporting-Analyst-OH-Marysville-Rose-International-Job-511700.html"
   },
   "5ff74ee31b96dbb3d18b": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "Senior Business Analyst - Corporate Philanthropy & Foundation Operations",
     "application_url": "https://www.roseint.com/Jobs/Business-Analyst-CA-Oakland-Rose-International-Job-511684.html"
   },
   "c3c12531f5b0b66ccc27": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Rose International",
     "job_title": "Senior Provider Claims Resolution Analyst",
     "application_url": "https://www.roseint.com/Jobs/Analyst-MD-Columbia-Rose-International-Job-511680.html"
   },
-  "58205c2f5e86d82545b3": {
-    "first_seen": "2026-12-05T03:20:22+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "Rose International",
-    "job_title": "NEW JOB OPENING IT INFRASTRUCTURE & SYSTEMS MONITORING ANALYST IN Memphis, TN, USA!",
-    "application_url": "https://www.roseint.com/Jobs/Analyst-TN-Memphis-Rose-International-Job-511677.html"
-  },
   "52176647527c6698e6d4": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "CompuGain",
     "job_title": "Sr. Data Analyst (Brokerage/Finance) - SQL/Python",
     "application_url": "https://jobs.smartrecruiters.com/Compugain1/743999723884801-sr-data-analyst-brokerage-finance-sql-python?oga=true"
   },
   "406d96610632ccfd5711": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "CompuGain",
     "job_title": "Sr. Data Engineer",
     "application_url": "https://jobs.smartrecruiters.com/Compugain1/743999722586402-sr-data-engineer?oga=true"
   },
   "23f82e7509479b843754": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Cognizant",
     "job_title": "Gen AI Engineer",
     "application_url": "https://careers.cognizant.com/us-en/jobs/20000322317/gen-ai-engineer"
   },
-  "18c167b13fc3f852fae8": {
-    "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+  "b5e91c232f07df58b3c3": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Cognizant",
-    "job_title": "GCP AI Architect (Hybrid)",
-    "application_url": "https://careers.cognizant.com/us-en/jobs/00071647811/gcp-ai-architect-hybrid"
+    "job_title": "GeoSpatial Sr.Analyst",
+    "application_url": "https://careers.cognizant.com/us-en/jobs/00071271561/geospatial-sranalyst"
   },
   "61cfa6c4cb2c1cafdadc": {
     "first_seen": "2026-11-20T20:52:02+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Analyst",
     "application_url": "https://careers.wipro.com/job/Analyst/19657-en_US"
   },
   "6891b756d97bc9ea06ef": {
     "first_seen": "2026-11-20T20:52:02+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Analyst",
     "application_url": "https://careers.wipro.com/job/Analyst/19047-en_US"
   },
   "e3125f24fd6a3d96a7ce": {
     "first_seen": "2026-12-07T13:46:26+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Analyst",
     "application_url": "https://careers.wipro.com/job/Analyst/195409-en_US"
   },
   "fe6be70fb905bef4c9ea": {
     "first_seen": "2026-11-23T13:08:56+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Analyst",
     "application_url": "https://careers.wipro.com/job/Analyst/216612-en_US"
   },
   "ecf23aebb6ab0e118044": {
     "first_seen": "2026-11-20T20:52:02+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Senior Analyst",
     "application_url": "https://careers.wipro.com/job/Senior-Analyst/16386-en_US"
   },
   "663466cf8efe1704798e": {
     "first_seen": "2026-11-24T14:18:25+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Senior Analyst",
     "application_url": "https://careers.wipro.com/job/Senior-Analyst/9061-en_US"
   },
   "d0052c07885ca1e61729": {
     "first_seen": "2026-11-20T20:52:02+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Analyst",
     "application_url": "https://careers.wipro.com/job/Analyst/23385-en_US"
   },
   "86c8c9984546be773dbb": {
     "first_seen": "2026-11-20T20:52:02+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Analyst",
     "application_url": "https://careers.wipro.com/job/Analyst/141558-en_US"
   },
   "36ecd46aae46e25ea1dd": {
     "first_seen": "2026-11-20T20:52:02+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: PROBLEM ANALYST L1",
     "application_url": "https://careers.wipro.com/job/PROBLEM-ANALYST-L1/215941-en_US"
   },
   "dbae72ccc0d7b3ec8954": {
     "first_seen": "2026-11-27T21:39:41+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: PROBLEM ANALYST L1",
     "application_url": "https://careers.wipro.com/job/PROBLEM-ANALYST-L1/215942-en_US"
   },
   "8efc12e5b0192075ee8c": {
     "first_seen": "2026-11-19T21:09:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Data Analyst",
     "application_url": "https://careers.wipro.com/job/Data-Analyst/200306-en_US"
   },
   "f8461490165d34f285be": {
     "first_seen": "2026-11-22T01:54:34+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Data Analyst",
     "application_url": "https://careers.wipro.com/job/Data-Analyst/220247-en_US"
   },
   "faa0fa65fba716f99840": {
     "first_seen": "2026-11-14T06:54:31+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Data Operations, Investment Data Management",
     "application_url": "https://careers.wipro.com/job/Data-Operations%2C-Investment-Data-Management/192721-en_US"
   },
   "5e3d0f71771330d514ff": {
     "first_seen": "2026-12-02T15:34:55+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: DATA ANALYST",
     "application_url": "https://careers.wipro.com/job/DATA-ANALYST/223299-en_US"
   },
   "30c570f721fbdd94759b": {
     "first_seen": "2026-12-04T10:12:18+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Data Analyst",
     "application_url": "https://careers.wipro.com/job/Data-Analyst/200194-en_US"
   },
   "6307aaf79784e8108520": {
     "first_seen": "2026-12-04T10:12:18+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Snowflake Data Engineer",
     "application_url": "https://careers.wipro.com/job/Snowflake-Data-Engineer/214241-en_US"
   },
   "d7b261f31e6b4c6dba6c": {
     "first_seen": "2026-12-07T13:46:26+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Data Governance - Collibra",
     "application_url": "https://careers.wipro.com/job/Data-Governance-Collibra/224921-en_US"
   },
-  "fa4ddbdba6e68e243ac3": {
-    "first_seen": "2026-11-25T19:44:29+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "Wipro",
-    "job_title": "Job Title: Data & Reporting Analyst",
-    "application_url": "https://careers.wipro.com/job/Data-&-Reporting-Analyst/196802-en_US"
-  },
   "cf728348f4c072288c54": {
     "first_seen": "2026-11-29T00:07:13+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Data Governance Architect",
     "application_url": "https://careers.wipro.com/job/Data-Governance-Architect/215599-en_US"
   },
   "490f54e7f1e3ace40e25": {
     "first_seen": "2026-12-01T16:29:41+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Snowflake Data Engineer",
     "application_url": "https://careers.wipro.com/job/Snowflake-Data-Engineer/206728-en_US"
   },
+  "fc1bfaf326d18ab6b5bd": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Wipro",
+    "job_title": "Job Title: AWS Data Engineer",
+    "application_url": "https://careers.wipro.com/job/AWS-Data-Engineer/214661-en_US"
+  },
   "0226862a4d1f589c4a80": {
     "first_seen": "2026-11-14T06:54:31+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: AI Architect",
     "application_url": "https://careers.wipro.com/job/AI-Architect/216178-en_US"
   },
   "662c40c1666aee9eadb3": {
     "first_seen": "2026-12-07T13:46:26+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: AI Architect",
     "application_url": "https://careers.wipro.com/job/AI-Architect/206273-en_US"
   },
   "10a9e425a07bcf527ca4": {
     "first_seen": "2026-11-30T00:34:51+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: Gen AI ARCHITECT",
     "application_url": "https://careers.wipro.com/job/Gen-AI-ARCHITECT/222444-en_US"
   },
   "e26bbbae914b6263282a": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Wipro",
     "job_title": "Job Title: AI ENGINEER L1",
     "application_url": "https://careers.wipro.com/job/AI-ENGINEER-L1/222280-en_US"
   },
+  "727b02c90fcfa33b16a8": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Nesco Resource",
+    "job_title": "HRIS Analyst",
+    "application_url": "https://www.nescoresource.com/job-details/hris-analyst-in-professional-jobs-1826836"
+  },
   "88584c45118670b94aa5": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Cyber Security Analyst II",
     "application_url": "https://www.nescoresource.com/job-details/cyber-security-analyst-ii-in-information-technology-jobs-1825498"
   },
   "48538f75d3e4a1d997b3": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Senior Project Analyst – OneStream",
     "application_url": "https://www.nescoresource.com/job-details/senior-project-analyst-%E2%80%93-onestream-in-information-technology-jobs-1825493"
   },
   "4905489a42237a161e68": {
     "first_seen": "2026-12-04T10:12:18+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Business Analyst",
     "application_url": "https://www.nescoresource.com/job-details/business-analyst-in-information-technology-jobs-1822502"
   },
   "2107bece2ddb3742f978": {
     "first_seen": "2026-12-03T17:43:38+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "HR Compliance Analyst",
     "application_url": "https://www.nescoresource.com/job-details/hr-compliance-analyst-in-professional-jobs-1821027"
   },
   "fd880add55a3e602cc26": {
     "first_seen": "2026-12-02T15:34:55+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Material Planning Analyst",
     "application_url": "https://www.nescoresource.com/job-details/material-planning-analyst-in-engineering-jobs-1819347"
   },
   "42dcc5ff646f65c0c1de": {
     "first_seen": "2026-12-02T15:34:55+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Material Planning Analyst",
     "application_url": "https://www.nescoresource.com/job-details/material-planning-analyst-in-engineering-jobs-1819348"
   },
   "2818bec2e454280d4b11": {
     "first_seen": "2026-12-02T15:34:55+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Senior Service Desk Analyst",
     "application_url": "https://www.nescoresource.com/job-details/senior-service-desk-analyst-in-information-technology-jobs-1819265"
   },
   "8bff5f7f4f7c72179dd6": {
     "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Syndicated Loan Trading Support Analyst",
     "application_url": "https://www.nescoresource.com/job-details/syndicated-loan-trading-support-analyst-in-accounting-finance-jobs-1814727"
   },
   "e5b0f7b966cc68909abc": {
     "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Business Intelligence Analyst - Higher Education & Financial Analytics",
     "application_url": "https://www.nescoresource.com/job-details/business-intelligence-analyst-higher-education-financial-analytics-in-information-technology-jobs-1811598"
   },
   "a19ccf52309d14cdd3ee": {
     "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Accountant Analyst",
     "application_url": "https://www.nescoresource.com/job-details/accountant-analyst-in-professional-jobs-1809713"
   },
-  "f4003a32e825dcb71f9a": {
-    "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "Nesco Resource",
-    "job_title": "IT Business Analyst - Finance Systems (SAP & OneStream)",
-    "application_url": "https://www.nescoresource.com/job-details/it-business-analyst-finance-systems-sap-onestream-in-information-technology-jobs-1809677"
-  },
-  "cee79fa57ba6d5a2265f": {
-    "first_seen": "2026-11-26T17:17:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "Nesco Resource",
-    "job_title": "eDiscovery Analyst",
-    "application_url": "https://www.nescoresource.com/job-details/ediscovery-analyst-in-information-technology-jobs-1806402"
-  },
   "83c74d45c9b8b3f7dfdf": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Nesco Resource",
     "job_title": "Equity Derivatives Trade Support Analyst",
     "application_url": "https://www.nescoresource.com/job-details/equity-derivatives-trade-support-analyst-in-professional-jobs-1806404"
   },
+  "2e8b02f611f0af032146": {
+    "first_seen": "2026-12-09T06:02:28+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Nesco Resource",
+    "job_title": "Business Analyst – EUC Governance / IT Risk",
+    "application_url": "https://www.nescoresource.com/job-details/business-analyst-%E2%80%93-euc-governance-it-risk-in-information-technology-jobs-1806403"
+  },
   "94127f00a007f79a22c5": {
     "first_seen": "2026-11-25T00:20:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Application Systems Analyst - Ann Arbor, MI | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1164583"
   },
   "ad54c45ff34880fe8904": {
     "first_seen": "2026-10-29T20:04:03+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Business Analyst - Boston, MA | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1160017"
   },
   "0f215dc206dffcc1b811": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Sr. Actuarial Analyst - Nashville, TN | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1166031"
   },
   "e1f37fd491e4ed960198": {
     "first_seen": "2026-12-02T15:34:55+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Business Systems Analyst (IAM) - Arlington, TX | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1165149"
   },
-  "5b225121e53aa3897f63": {
-    "first_seen": "2026-11-15T07:02:38+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "The Judge Group",
-    "job_title": "Automation Quality Analyst - Wilmington, DE | Judge Group",
-    "application_url": "https://www.judge.com/jobs/details/1156342"
-  },
   "4543721d83df6c7d7a3f": {
     "first_seen": "2026-11-10T23:44:06+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Inventory Analyst - Fairfield, OH | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1161294"
   },
-  "4acdaa4ab7e4b530671a": {
-    "first_seen": "2026-11-19T03:12:03+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+  "5b225121e53aa3897f63": {
+    "first_seen": "2026-11-15T07:02:38+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
-    "job_title": "MP&P Technical Analyst 2 - Berkeley, MO | Judge Group",
-    "application_url": "https://www.judge.com/jobs/details/1088187"
+    "job_title": "Automation Quality Analyst - Wilmington, DE | Judge Group",
+    "application_url": "https://www.judge.com/jobs/details/1156342"
   },
   "98e96b32895d49362b74": {
     "first_seen": "2026-10-30T17:26:22+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Vulnerability Analyst - REMOTE | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1159994"
   },
-  "64cc842741cf023b5659": {
-    "first_seen": "2026-11-19T21:09:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+  "4acdaa4ab7e4b530671a": {
+    "first_seen": "2026-11-19T03:12:03+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
-    "job_title": "Finance Analyst - Charlotte, NC | Judge Group",
-    "application_url": "https://www.judge.com/jobs/details/1161709"
+    "job_title": "MP&P Technical Analyst 2 - Berkeley, MO | Judge Group",
+    "application_url": "https://www.judge.com/jobs/details/1088187"
   },
   "4f3de9bf942013deebd3": {
     "first_seen": "2026-09-21T21:30:32+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Analyst / Business Systems Analyst - Westlake, TX | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1153276"
   },
-  "1e0e17c6836431b00c34": {
+  "64cc842741cf023b5659": {
     "first_seen": "2026-11-19T21:09:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
-    "job_title": "Business Systems Analyst IV - Buffalo, NY | Judge Group",
-    "application_url": "https://www.judge.com/jobs/details/1159679"
+    "job_title": "Finance Analyst - Charlotte, NC | Judge Group",
+    "application_url": "https://www.judge.com/jobs/details/1161709"
   },
   "8dcc19b14c4be5c1796b": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Analyst IV - Rosemead, CA | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1166053"
   },
+  "1e0e17c6836431b00c34": {
+    "first_seen": "2026-11-19T21:09:20+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "The Judge Group",
+    "job_title": "Business Systems Analyst IV - Buffalo, NY | Judge Group",
+    "application_url": "https://www.judge.com/jobs/details/1159679"
+  },
   "fede6ea1e61fd0ee88d0": {
     "first_seen": "2026-10-21T19:05:50+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Profiling Analyst - REMOTE | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1157719"
   },
+  "f6f1245d09b30e5f7e5b": {
+    "first_seen": "2026-11-24T02:49:05+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "The Judge Group",
+    "job_title": "Finance Analyst - Charlotte, NC | Judge Group",
+    "application_url": "https://www.judge.com/jobs/details/1156154"
+  },
   "9cce9492d8cbfd5965cb": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "IT Portfolio Analyst I - Arlington, TX | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1166137"
   },
   "f65f6db02b0c7cdf1632": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "IT Portfolio Analyst II - Arlington, TX | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1166156"
   },
-  "f6f1245d09b30e5f7e5b": {
-    "first_seen": "2026-11-24T02:49:05+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "The Judge Group",
-    "job_title": "Finance Analyst - Charlotte, NC | Judge Group",
-    "application_url": "https://www.judge.com/jobs/details/1156154"
-  },
   "c57000e088e0d5947c9b": {
     "first_seen": "2026-10-27T02:31:44+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Business Analyst - Oklahoma City, OK | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1159386"
   },
   "867e313f74ad45486e73": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Tapestry Configuration Analyst - REMOTE | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1099718"
   },
   "e6bfdc14ab07a00afed3": {
     "first_seen": "2026-12-05T03:20:22+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Engineer - Wilmington, DE | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1163793"
   },
   "59e6115cbc081d162584": {
     "first_seen": "2026-11-02T16:14:25+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Senior Data Engineer - Boston, MA | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1160038"
   },
   "08235b6ed1d3bb3d906f": {
     "first_seen": "2026-10-13T04:01:58+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Engineer - Scottsdale, AZ | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1157083"
   },
   "2748206b27a692a71b6d": {
     "first_seen": "2026-11-11T22:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Lead Data Engineer - Columbus, OH | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1161731"
   },
   "ea39486ecbc17c58f833": {
     "first_seen": "2026-11-25T00:20:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "CAI Modernization Data Conversion Analyst - Harrisburg, PA | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1164440"
   },
   "f4b88ae40a831bc46d75": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Management Analyst - Charlotte, NC | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1165575"
   },
   "c71947cbb7c82f6e5c8f": {
     "first_seen": "2026-11-05T20:32:50+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Scientist IV - Bridgewater, NJ | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1073820"
   },
   "44578364a3cdcdd6efce": {
     "first_seen": "2026-11-03T01:25:48+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "SAP Data Quality Analyst - REMOTE | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1159846"
   },
   "c5596ae75e6cc40caf6b": {
     "first_seen": "2026-11-20T12:08:15+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Engineer & Insights Analyst - Harrisburg, PA | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1161275"
   },
   "d938d6203c1d3b59bd0e": {
     "first_seen": "2026-11-16T20:05:32+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Analyst - IT - II - Irving, TX | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1078884"
   },
-  "c7c0ca27d496becad85c": {
-    "first_seen": "2026-11-14T22:53:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "The Judge Group",
-    "job_title": "Data Analyst - IT - V - Lake Mary, FL | Judge Group",
-    "application_url": "https://www.judge.com/jobs/details/1103157"
-  },
   "7f9456c41e141c2d8a8b": {
     "first_seen": "2026-12-07T13:46:26+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Platform Engineer - Urbandale, IA | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1165399"
   },
+  "c7c0ca27d496becad85c": {
+    "first_seen": "2026-11-14T22:53:20+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "The Judge Group",
+    "job_title": "Data Analyst - IT - V - Lake Mary, FL | Judge Group",
+    "application_url": "https://www.judge.com/jobs/details/1103157"
+  },
   "21e0490d34deb26b41dd": {
     "first_seen": "2026-12-05T03:20:22+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Data Analyst - Customer Experience Insights - New York City, NY | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1160155"
   },
   "85f7c918e0803ed173c1": {
     "first_seen": "2026-11-19T21:09:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "CORP - Lead AI Engineer - Houston, TX | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1163875"
   },
   "5127140d069f1eb51c7d": {
     "first_seen": "2026-11-27T12:36:23+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "AI/ML Engineer (GenAI) - Chandler, AZ | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1085116"
   },
   "2fcb9919e155b69c5517": {
     "first_seen": "2026-11-30T22:57:45+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "The Judge Group",
     "job_title": "Principal AI Architect & Hands-On Technical Lead - Dublin, CA | Judge Group",
     "application_url": "https://www.judge.com/jobs/details/1162792"
   },
   "2bb0d66e462a56093e20": {
     "first_seen": "2026-12-07T13:46:26+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "GIS Analyst",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-005238782/GIS-Analyst"
   },
   "e2c041c76a163e1cf8a4": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Data Analyst",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006449460/Data-Analyst"
   },
   "2dce7a8328ebcaaff889": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Data Analyst job in Olathe, Kansas, USA | Actalent Careers",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006467483/Data-Analyst"
   },
   "8fbe5732fada2c954786": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Senior Quality Control Analyst",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006441088/Senior-Quality-Control-Analyst"
   },
   "4a7d407bda7fdaf60819": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Senior Quality Control Analyst",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006453330/Senior-Quality-Control-Analyst"
   },
   "2d0858c0653267734cd8": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Content Metadata Analyst",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006452406/Content-Metadata-Analyst"
   },
   "b924ffd956076ba5eb28": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Pathology Lab Analyst job in De Pere, Wisconsin, USA | Actalent Careers",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006462405/Pathology-Lab-Analyst"
   },
   "f63f311635cc4b978c03": {
     "first_seen": "2026-12-08T04:47:20+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Change Control Analyst",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006443977/Change-Control-Analyst"
   },
   "5030471d4eaa05afdbbc": {
     "first_seen": "2026-12-07T02:58:08+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "URGENTLY HIRING: Quality Analyst job in Vandalia, Ohio, USA | Actalent Careers",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006463021/URGENTLY-HIRING-Quality-Analyst"
   },
-  "db2cd5726dcac7787a2b": {
-    "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
-    "company": "Actalent",
-    "job_title": "Quality Analyst I",
-    "application_url": "https://careers.actalentservices.com/us/en/job/JP-006442966/Quality-Analyst-I"
-  },
   "79dca00c9be20e7807d0": {
     "first_seen": "2026-12-08T18:43:21+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Actalent",
     "job_title": "Quality Analyst I",
     "application_url": "https://careers.actalentservices.com/us/en/job/JP-006443773/Quality-Analyst-I"
   },
+  "db2cd5726dcac7787a2b": {
+    "first_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
+    "company": "Actalent",
+    "job_title": "Quality Analyst I",
+    "application_url": "https://careers.actalentservices.com/us/en/job/JP-006442966/Quality-Analyst-I"
+  },
   "9bf4a4e2dae5cc85a155": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Big Data Engineer",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/743999658352528-big-data-engineer?oga=true"
   },
   "c46f1d2e683e01fd3d10": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Oracle eBS Techno Functional Analyst",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/103403807-oracle-ebs-techno-functional-analyst?oga=true"
   },
   "05b173f523c68702bbf4": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Report developer/analyst/consultant",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/93290901-report-developer-analyst-consultant?oga=true"
   },
   "21e4d98805199fb268c1": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Data Analyst R Programming",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/91738120-data-analyst-r-programming?oga=true"
   },
   "29d3945c6149cb7d27ce": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "IVR Business Analyst",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/91706803-ivr-business-analyst?oga=true"
   },
   "eb910a182e0aacee19cf": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Database Administrator (NoSQL / Oracle)",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/91427603-database-administrator-nosql-oracle-?oga=true"
   },
   "5e42a504d189fe30c4fa": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Data Architect With Azure",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/90995931-data-architect-with-azure?oga=true"
   },
   "e765218d0ec589c265ea": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "System Analyst (BI/DWH)",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/90758817-system-analyst-bi-dwh-?oga=true"
   },
   "0d140e426844c92e6ab8": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Workforce Management Analyst",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/90104456-workforce-management-analyst?oga=true"
   },
   "48ab717cae2854563a90": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Kronos Analyst",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/90104402-kronos-analyst?oga=true"
   },
   "2acf8accb8cab7cf4980": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Data Modeler",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/90036367-data-modeler?oga=true"
   },
   "42d3008393a735c10ebf": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Data Modeler (Physical Modeling & Oracle)",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/89389114-data-modeler-physical-modeling-oracle-?oga=true"
   },
   "dd7b5f57e42a3e48d371": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Data Warehouse Architect",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/88757017-data-warehouse-architect?oga=true"
   },
   "067704edcb00e117f37a": {
     "first_seen": "2026-07-30T00:33:09+00:00",
-    "last_seen": "2026-12-08T18:43:21+00:00",
+    "last_seen": "2026-12-09T06:02:28+00:00",
     "company": "Agile Enterprise Solutions",
     "job_title": "Data Architect ( Hadoop / Spark )",
     "application_url": "https://jobs.smartrecruiters.com/AgileEnterpriseSolutions/88518504-data-architect-hadoop-spark-?oga=true"
